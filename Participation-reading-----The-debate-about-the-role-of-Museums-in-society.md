@@ -1,6 +1,4 @@
-**Museums... So what?**
-
-R J Stein - Executive Vice President American Alliance of Museums
+**Museums... So what?** by R J Stein - Executive Vice President American Alliance of Museums
 
 This article was provided as preparatory reading before the first 'Future of Cultural Heritage' workshop.
 
