@@ -1,6 +1,8 @@
 **The Participatory Museum** - Nina Simon - Director of the Museum of Art and History in Santa Cruz
 
-Intro from New Citizenship:
+This article was provided as preparatory reading before the first 'Future of Cultural Heritage' workshop.
+
+This is New Citizenship's intro to the article:
 
 A few of you have mentioned Nina Simon already, her first book - The Participatory Museum - is a really comprehensive
 study focused on the 'how' of participatory practice. Worth a read is Nina's reflection on the book 5 years on where she
