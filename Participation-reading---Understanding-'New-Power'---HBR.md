@@ -1,3 +1,6 @@
+**Understanding 'New Power'**   
+Harvard Business Review
+
 This article was provided as preparatory reading before the first 'Future of Cultural Heritage' workshop.
 
 This is New Citizenship's intro to the article:
