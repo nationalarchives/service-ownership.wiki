@@ -1,6 +1,6 @@
 **Museums... So what?** by R J Stein - Executive Vice President American Alliance of Museums
 
-This article was provided as preparatory reading before the first 'Future of Cultural Heritage' workshop.
+These articles were provided as preparatory reading before the first 'Future of Cultural Heritage' workshop.
 
 This is New Citizenship's intro to the articles:
 
