@@ -2,6 +2,10 @@
 
 R J Stein - Executive Vice President American Alliance of Museums
 
+This article was provided as preparatory reading before the first 'Future of Cultural Heritage' workshop.
+
+This is New Citizenship's intro to the articles:
+
 Not a new article but one that made a few waves in response to the philosopher Peter Singer's challenge that
 money is better spent on causes that can can demonstrate social impact rather than on cultural heritage organisations.
 Stein talks about the huge and unique impact that cultural heritage organisations are capable of having while
